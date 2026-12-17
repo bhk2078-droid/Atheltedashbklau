@@ -561,5 +561,20 @@
    3
   ]
  },
- "device": "Garmin Forerunner 970"
+ "device": "Garmin Forerunner 970",
+ "nutrition": {
+  "source": "Alma",
+  "pulled_at": "2026-12-17T16:55:00-05:00",
+  "days": [
+   {
+    "date": "2026-12-17",
+    "kcal": 2416,
+    "p": 194.6,
+    "c": 290.6,
+    "f": 54.4,
+    "fiber": 38.7,
+    "meals": 3
+   }
+  ]
+ }
 }

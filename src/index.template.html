@@ -369,10 +369,17 @@ function checksHtml(){
   });
   return {html:html,done:done,n:items.length};
 }
+function synced(){return (D.nutrition||{}).days||[]}
+function nday(k){
+  var a=synced().filter(function(d){return d.date===k})[0];
+  if(a) return {p:Math.round(a.p),c:Math.round(a.c),f:Math.round(a.f),kcal:Math.round(a.kcal),fiber:a.fiber,meals:a.meals,app:D.nutrition.source};
+  return S.macroDays[k]||null;
+}
+function ndays(){var u={}; synced().forEach(function(d){u[d.date]=1}); Object.keys(S.macroDays).forEach(function(k){u[k]=1}); return Object.keys(u).length}
 function macroState(){
-  var day=S.macroDays[TODAY]||{}, tg=S.targets;
-  function kc(o){return (+o.p||0)*4+(+o.c||0)*4+(+o.f||0)*9}
-  return {day:day,tg:tg,kcal:Math.round(kc(day)),tkcal:Math.round(kc(tg)),has:(+tg.p>0||+tg.c>0||+tg.f>0),kc:kc};
+  var day=nday(TODAY)||{}, tg=S.targets;
+  function kc(o){return o.kcal!=null?o.kcal:(+o.p||0)*4+(+o.c||0)*4+(+o.f||0)*9}
+  return {day:day,tg:tg,kcal:Math.round(kc(day)),tkcal:Math.round(kc(tg)),has:(+tg.p>0||+tg.c>0||+tg.f>0),kc:kc,app:day.app||""};
 }
 
 /* ---------- pages ---------- */
@@ -472,10 +479,12 @@ workouts:{name:"Workouts",icon:"workouts",render:function(){
 }},
 
 nutrition:{name:"Nutrition",icon:"food",render:function(){
+  var m0=macroState(), when=m0.app?new Date(D.nutrition.pulled_at).toLocaleTimeString("en-US",{hour:"numeric",minute:"2-digit"}):"";
   var html=
   card("c4","Daily fueling",wd(TODAY)+" "+md(TODAY),'<div id="nViz"></div>')+
-  card("c4","Log today","grams",
-    '<div class="g3"><div><label class="f" for="inP">Protein</label><input type="number" inputmode="numeric" min="0" id="inP" data-in="p"></div><div><label class="f" for="inC">Carbs</label><input type="number" inputmode="numeric" min="0" id="inC" data-in="c"></div><div><label class="f" for="inF">Fat</label><input type="number" inputmode="numeric" min="0" id="inF" data-in="f"></div></div>'+
+  card("c4",m0.app?"From "+m0.app:"Log today",m0.app?m0.day.meals+" meals":"grams",
+    (m0.app?'<div class="rows" style="margin-top:0"><div class="rw"><span>Calories</span><span>'+m0.kcal.toLocaleString()+' kcal</span></div><div class="rw"><span>Protein</span><span>'+m0.day.p+' g</span></div><div class="rw"><span>Carbs</span><span>'+m0.day.c+' g</span></div><div class="rw"><span>Fat</span><span>'+m0.day.f+' g</span></div><div class="rw"><span>Fiber</span><span>'+Math.round(m0.day.fiber)+' g</span></div></div><p class="note">Logged in '+m0.app+', pulled at '+when+'. Later meals show after the next refresh.</p>':
+    '<div class="g3"><div><label class="f" for="inP">Protein</label><input type="number" inputmode="numeric" min="0" id="inP" data-in="p"></div><div><label class="f" for="inC">Carbs</label><input type="number" inputmode="numeric" min="0" id="inC" data-in="c"></div><div><label class="f" for="inF">Fat</label><input type="number" inputmode="numeric" min="0" id="inF" data-in="f"></div></div>')+
     '<div class="lab" style="margin:20px 0 10px">Daily targets</div>'+
     '<div class="g3"><div><label class="f" for="tgP">Protein</label><input type="number" inputmode="numeric" min="0" id="tgP" data-tg="p"></div><div><label class="f" for="tgC">Carbs</label><input type="number" inputmode="numeric" min="0" id="tgC" data-tg="c"></div><div><label class="f" for="tgF">Fat</label><input type="number" inputmode="numeric" min="0" id="tgF" data-tg="f"></div></div>'+
     '<div class="btns"><label class="btn" for="csv">Import a CSV</label><input type="file" id="csv" accept=".csv,text/csv" hidden></div><p class="note" id="csvMsg">Columns: date (YYYY-MM-DD), protein, carbs, fat.</p>')+
@@ -485,7 +494,7 @@ nutrition:{name:"Nutrition",icon:"food",render:function(){
     var m=macroState();
     ["p","c","f"].forEach(function(k){
       var a=document.querySelector('[data-in="'+k+'"]'), b=document.querySelector('[data-tg="'+k+'"]');
-      if(m.day[k]!==undefined) a.value=m.day[k]; if(m.tg[k]) b.value=m.tg[k];
+      if(a&&m.day[k]!==undefined) a.value=m.day[k]; if(m.tg[k]) b.value=m.tg[k];
     });
   }};
 }},
@@ -517,16 +526,16 @@ race:{name:"Race plan",icon:"race",render:function(){
 }},
 
 sources:{name:"Sources",icon:"sources",render:function(){
-  var N=D.nights, R=D.daily, A=D.activities, nn=Object.keys(S.notes).length, nm=Object.keys(S.macroDays).length;
+  var N=D.nights, R=D.daily, A=D.activities, nn=Object.keys(S.notes).length, nm=ndays(), app=synced().length?D.nutrition.source:"";
   var actDays={}; A.forEach(function(a){actDays[a.date]=1}); var ad=Object.keys(actDays).length;
   function sv(l,v,of){return '<div class="sv"><span>'+l+'</span><div class="tr"><i style="width:'+(of?v/of*100:0)+'%"></i></div><b>'+v+'d</b></div>'}
   var pulled=new Date(D.pulled_at).toLocaleString("en-US",{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
-  var head={meta:"Sources · as of "+md(ASOF),h1:"<b>1 wearable.</b> Two logs you keep.",facts:["Garmin through Athlete Data","Fitr and macros typed in here","Days with data, last "+N.length]};
+  var head={meta:"Sources · as of "+md(ASOF),h1:app?"<b>2 sources.</b> One log you keep.":"<b>1 wearable.</b> Two logs you keep.",facts:["Garmin through Athlete Data",app?app+" for food, Fitr typed in here":"Fitr and macros typed in here","Days with data, last "+N.length]};
   var html=
   card("c4","Wearable","Active",'<div class="sname">Garmin</div><p class="note" style="margin:0">'+D.device+" · pulled "+pulled+'</p><p class="note">Leads: sleep, HRV, resting heart rate, workouts, steps.</p>'+
     sv("Sleep",N.length,N.length)+sv("HRV",N.length,N.length)+sv("Workouts",ad,N.length)+sv("Readiness",R.length,N.length)+'<div class="src">Via Athlete Data</div>')+
   card("c4","Workout text",nn?"In use":"Empty",'<div class="sname">Fitr</div><p class="note" style="margin:0">Pasted by you on the Workouts and Race plan pages.</p>'+sv("Days written",nn,N.length)+'<div class="btns"><a class="btn" href="#workouts">Add a workout</a></div>')+
-  card("c4","Nutrition",nm?"In use":"Empty",'<div class="sname">Macros</div><p class="note" style="margin:0">Typed or imported by you on the Nutrition page.</p>'+sv("Days logged",nm,N.length)+'<div class="btns"><a class="btn" href="#nutrition">Log today</a></div>')+
+  card("c4","Nutrition",app?"Active":(nm?"In use":"Empty"),'<div class="sname">'+(app||"Macros")+'</div><p class="note" style="margin:0">'+(app?"Meals you log in "+app+". Leads: calories, protein, carbs, fat, fiber.":"Typed or imported by you on the Nutrition page.")+'</p>'+sv("Days logged",nm,N.length)+'<div class="btns"><a class="btn" href="#nutrition">'+(app?"Open nutrition":"Log today")+'</a></div>')+
   card("c12","Your entries","This browser only",'<p class="note" style="margin:0;max-width:70ch">Checklist ticks, Fitr text, macros and race notes are saved in this browser. Export them to move to another device or keep a backup.</p><div class="btns"><button class="btn pri" type="button" id="exp">Export my entries</button><label class="btn" for="imp">Import entries</label><input type="file" id="imp" accept="application/json,.json" hidden></div>');
   draws=[];
   return {head:head,html:html};
@@ -535,11 +544,12 @@ sources:{name:"Sources",icon:"sources",render:function(){
 
 function nutriHead(){
   var m=macroState(), p=+m.day.p||0, t=+m.tg.p||0, h1;
-  if(!m.has) h1="<b>Set your targets.</b> Then log the day.";
+  if(!m.has&&m.kcal) h1="<b>"+m.kcal.toLocaleString()+" kcal</b> so far today.";
+  else if(!m.has) h1="<b>Set your targets.</b> Then log the day.";
   else if(t&&p>=t) h1="<b>Protein hit.</b> "+p+" of "+t+" g.";
   else if(t) h1="<b>Protein at</b> "+p+" of "+t+" g.";
   else h1="<b>"+m.kcal.toLocaleString()+"</b> of "+m.tkcal.toLocaleString()+" kcal.";
-  return {meta:"Nutrition · "+wd(TODAY)+" "+md(TODAY),h1:h1,facts:[m.kcal?m.kcal.toLocaleString()+" kcal counted from grams":"Nothing logged yet today",(function(n){return n+(n===1?" day":" days")+" on file"})(Object.keys(S.macroDays).length),"Typed or imported by you"]};
+  return {meta:"Nutrition · "+wd(TODAY)+" "+md(TODAY),h1:h1,facts:[m.kcal?m.kcal.toLocaleString()+(m.app?" kcal logged in "+m.app:" kcal counted from grams"):"Nothing logged yet today",(function(n){return n+(n===1?" day":" days")+" on file"})(ndays()),m.app?(m.has?"Targets set by you":"Add targets to track against"):"Typed or imported by you"]};
 }
 function nutriViz(){
   var m=macroState(), MM=[["p","Protein","var(--s1)"],["c","Carbs","var(--s3)"],["f","Fat","var(--s2)"]];
@@ -547,12 +557,12 @@ function nutriViz(){
     MM.map(function(x){var v=+m.day[x[0]]||0,t=+m.tg[x[0]]||0;return '<div class="hb"><span>'+x[1]+'</span><div class="tr"><i style="width:'+(t?Math.min(100,v/t*100):0)+'%;background:'+x[2]+'"></i></div><b>'+v+'g</b></div>'}).join("")+
     '<p class="note">'+(m.has?"Bars fill toward your targets.":"Add targets and the ring and bars start filling.")+'</p>';
   var ks=[]; for(var i=6;i>=0;i--) ks.push(add(TODAY,-i));
-  var t=+m.tg.p||0, mx=Math.max(t*1.15,Math.max.apply(0,ks.map(function(k){return +(S.macroDays[k]||{}).p||0})),50);
+  var t=+m.tg.p||0, mx=Math.max(t*1.15,Math.max.apply(0,ks.map(function(k){return +(nday(k)||{}).p||0})),50);
   $("nGoal").textContent=t?"goal "+t+" g":"no goal yet";
-  if(ks.some(function(k){return S.macroDays[k]})){
+  if(ks.some(function(k){return nday(k)})){
     $("nHist").innerHTML='<div class="chart" id="cProt"></div>';
     barChart($("cProt"),{h:200,max:mx,axis:false,bw:30,series:[{key:"p",color:"var(--bar)"}],ref:t?{v:t,label:t+" g"}:null,label:"Protein grams, last 7 days",
-      rows:ks.map(function(k){var o=S.macroDays[k]||{};return {x:wd(k).charAt(0),p:+o.p||0,now:k===TODAY,top:o.p?o.p:"",tip:"<b>"+wd(k)+" "+md(k)+"</b><br>"+(S.macroDays[k]?"Protein "+(+o.p||0)+" g · carbs "+(+o.c||0)+" g · fat "+(+o.f||0)+" g<br><span>"+Math.round(m.kc(o)).toLocaleString()+" kcal</span>":"<span>Not logged</span>")}})});
+      rows:ks.map(function(k){var o=nday(k)||{};return {x:wd(k).charAt(0),p:+o.p||0,now:k===TODAY,top:o.p?o.p:"",tip:"<b>"+wd(k)+" "+md(k)+"</b><br>"+(nday(k)?"Protein "+(+o.p||0)+" g · carbs "+(+o.c||0)+" g · fat "+(+o.f||0)+" g<br><span>"+Math.round(m.kc(o)).toLocaleString()+" kcal</span>":"<span>Not logged</span>")}})});
   } else $("nHist").innerHTML='<p class="note">Your last seven days show up here once you log or import them.</p>';
 }
 
