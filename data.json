@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-17",
- "pulled_at": "2026-12-17T16:05:00-05:00",
+ "pulled_at": "2026-12-17T18:08:55-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
@@ -491,6 +491,7 @@
    "strength": 1.8,
    "other": 1.0,
    "run_mi": 16.0,
+   "ride_mi": 17.8,
    "sessions": 12
   },
   {
@@ -501,6 +502,7 @@
    "strength": 1.6,
    "other": 0,
    "run_mi": 30.0,
+   "ride_mi": 70.8,
    "sessions": 14
   },
   {
@@ -511,6 +513,7 @@
    "strength": 1.5,
    "other": 1.0,
    "run_mi": 28.7,
+   "ride_mi": 50.5,
    "sessions": 13
   },
   {
@@ -521,6 +524,7 @@
    "strength": 0,
    "other": 2.0,
    "run_mi": 10.0,
+   "ride_mi": 21.6,
    "sessions": 9,
    "note": "Race week"
   },
@@ -532,9 +536,9 @@
    "strength": 0,
    "other": 0,
    "run_mi": 7.5,
+   "ride_mi": 20.8,
    "sessions": 5,
-   "partial_days": 4,
-   "ride_mi": 20.8
+   "partial_days": 4
   }
  ],
  "race": {
@@ -564,7 +568,7 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-17T16:55:00-05:00",
+  "pulled_at": "2026-12-17T18:08:55-05:00",
   "days": [
    {
     "date": "2026-12-17",
@@ -573,7 +577,7 @@
     "c": 290.6,
     "f": 54.4,
     "fiber": 38.7,
-    "meals": 3
+    "meals": 6
    }
   ]
  }
