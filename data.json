@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-19",
- "pulled_at": "2026-12-19T13:29:08-05:00",
+ "pulled_at": "2026-12-19T17:28:53-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
@@ -60,7 +60,7 @@
    "date": "2026-12-12",
    "readiness": 35,
    "verdict": "rest",
-   "load": 87.6,
+   "load": 87.5,
    "steps": 20971,
    "sleep_debt_min": 129
   },
@@ -578,7 +578,7 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-19T13:29:08-05:00",
+  "pulled_at": "2026-12-19T17:28:53-05:00",
   "days": [
    {
     "date": "2026-12-17",
