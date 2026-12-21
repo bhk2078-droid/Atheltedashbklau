@@ -1,27 +1,27 @@
 {
  "as_of": "2026-12-21",
- "pulled_at": "2026-12-21T06:29:46-05:00",
+ "pulled_at": "2026-12-21T08:29:17-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
-  "readiness": 45,
-  "verdict": "rest",
-  "hrv": 99,
-  "hrv_z": -0.68,
-  "rhr": 39,
-  "rhr_z": 0.83,
-  "sleep_min": 380,
-  "sleep_score": 74,
-  "sleep_debt_min": 140,
-  "respiration": 14.8
+  "readiness": 94,
+  "verdict": "go_hard",
+  "hrv": 117,
+  "hrv_z": 1.09,
+  "rhr": 36,
+  "rhr_z": -0.92,
+  "sleep_min": 558,
+  "sleep_score": 88,
+  "sleep_debt_min": 101,
+  "respiration": 15.1
  },
  "baseline": {
-  "hrv_mean": 105.9,
-  "hrv_sd": 10.2,
+  "hrv_mean": 106.1,
+  "hrv_sd": 10.1,
   "rhr_mean": 37.6,
   "rhr_sd": 1.7,
-  "nights": 59,
-  "sleep_need_min": 528
+  "nights": 60,
+  "sleep_need_min": 531
  },
  "daily": [
   {
@@ -70,15 +70,15 @@
    "verdict": "rest",
    "load": 48.7,
    "steps": 7086,
-   "sleep_debt_min": 60
+   "sleep_debt_min": 67
   },
   {
    "date": "2026-12-15",
-   "readiness": 47,
+   "readiness": 46,
    "verdict": "rest",
    "load": 96.7,
    "steps": 18184,
-   "sleep_debt_min": 52
+   "sleep_debt_min": 59
   },
   {
    "date": "2026-12-16",
@@ -86,7 +86,7 @@
    "verdict": "rest",
    "load": 65.6,
    "steps": 11937,
-   "sleep_debt_min": 24
+   "sleep_debt_min": 30
   },
   {
    "date": "2026-12-17",
@@ -94,7 +94,7 @@
    "verdict": "steady",
    "load": 57.1,
    "steps": 15530,
-   "sleep_debt_min": 10
+   "sleep_debt_min": 16
   },
   {
    "date": "2026-12-18",
@@ -102,39 +102,26 @@
    "verdict": "go_hard",
    "load": 87.4,
    "steps": 18567,
-   "sleep_debt_min": 15
+   "sleep_debt_min": 21
   },
   {
    "date": "2026-12-19",
-   "readiness": 64,
+   "readiness": 63,
    "verdict": "steady",
    "load": 59.9,
    "steps": 12940,
-   "sleep_debt_min": 62
+   "sleep_debt_min": 68
   },
   {
    "date": "2026-12-20",
-   "readiness": 45,
+   "readiness": 44,
    "verdict": "rest",
    "load": 54.7,
    "steps": 14878,
-   "sleep_debt_min": 140
+   "sleep_debt_min": 147
   }
  ],
  "nights": [
-  {
-   "date": "2026-12-07",
-   "asleep": 494,
-   "deep": 84,
-   "light": 339,
-   "rem": 71,
-   "awake": 20,
-   "score": 82,
-   "bed": "21:31",
-   "wake": "06:05",
-   "hrv": 107,
-   "rhr": 37
-  },
   {
    "date": "2026-12-08",
    "asleep": 473,
@@ -303,6 +290,19 @@
    "wake": "05:30",
    "hrv": 99,
    "rhr": 39
+  },
+  {
+   "date": "2026-12-21",
+   "asleep": 558,
+   "deep": 56,
+   "light": 410,
+   "rem": 92,
+   "awake": 9,
+   "score": 88,
+   "bed": "21:33",
+   "wake": "07:00",
+   "hrv": 117,
+   "rhr": 36
   }
  ],
  "activities": [
