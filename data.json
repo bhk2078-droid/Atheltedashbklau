@@ -1,19 +1,19 @@
 {
  "as_of": "2026-12-23",
- "pulled_at": "2026-12-23T06:30:00-05:00",
+ "pulled_at": "2026-12-23T08:29:36-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
-  "readiness": 28,
+  "readiness": 39,
   "verdict": "rest",
   "hrv": 98,
   "hrv_z": -0.83,
-  "rhr": 41,
-  "rhr_z": 2.01,
+  "rhr": 39,
+  "rhr_z": 0.85,
   "sleep_min": 506,
   "sleep_score": 90,
   "sleep_debt_min": 74,
-  "respiration": 16.7
+  "respiration": 15.6
  },
  "baseline": {
   "hrv_mean": 106.4,
@@ -114,7 +114,7 @@
   },
   {
    "date": "2026-12-23",
-   "readiness": 28,
+   "readiness": 39,
    "verdict": "rest",
    "load": null,
    "steps": null,
@@ -302,7 +302,7 @@
    "bed": "21:53",
    "wake": "06:24",
    "hrv": 98,
-   "rhr": 41
+   "rhr": 39
   }
  ],
  "activities": [
@@ -570,7 +570,7 @@
    "run_mi": 0.0,
    "ride_mi": 23.0,
    "sessions": 5,
-   "partial_days": 2
+   "partial_days": 3
   }
  ],
  "race": {
@@ -600,7 +600,7 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-23T06:30:00-05:00",
+  "pulled_at": "2026-12-23T08:29:36-05:00",
   "days": [
    {
     "date": "2026-12-17",
