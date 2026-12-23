@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-22",
- "pulled_at": "2026-12-22T13:29:00-05:00",
+ "pulled_at": "2026-12-22T16:28:00-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
@@ -12,7 +12,7 @@
   "rhr_z": -0.32,
   "sleep_min": 527,
   "sleep_score": 95,
-  "sleep_debt_min": 82,
+  "sleep_debt_min": 78,
   "respiration": 16.0
  },
  "baseline": {
@@ -21,7 +21,7 @@
   "rhr_mean": 37.6,
   "rhr_sd": 1.7,
   "nights": 60,
-  "sleep_need_min": 533
+  "sleep_need_min": 531
  },
  "daily": [
   {
@@ -70,7 +70,7 @@
    "verdict": "rest",
    "load": 65.6,
    "steps": 11937,
-   "sleep_debt_min": 34
+   "sleep_debt_min": 30
   },
   {
    "date": "2026-12-17",
@@ -78,7 +78,7 @@
    "verdict": "steady",
    "load": 57.1,
    "steps": 15530,
-   "sleep_debt_min": 19
+   "sleep_debt_min": 16
   },
   {
    "date": "2026-12-18",
@@ -86,7 +86,7 @@
    "verdict": "go_hard",
    "load": 87.4,
    "steps": 18567,
-   "sleep_debt_min": 25
+   "sleep_debt_min": 21
   },
   {
    "date": "2026-12-19",
@@ -94,7 +94,7 @@
    "verdict": "steady",
    "load": 59.9,
    "steps": 12940,
-   "sleep_debt_min": 72
+   "sleep_debt_min": 68
   },
   {
    "date": "2026-12-20",
@@ -102,7 +102,7 @@
    "verdict": "rest",
    "load": 54.7,
    "steps": 14878,
-   "sleep_debt_min": 151
+   "sleep_debt_min": 147
   },
   {
    "date": "2026-12-21",
@@ -110,15 +110,15 @@
    "verdict": "go_hard",
    "load": 93.6,
    "steps": 14729,
-   "sleep_debt_min": 105
+   "sleep_debt_min": 101
   },
   {
    "date": "2026-12-22",
    "readiness": 76,
    "verdict": "steady",
-   "load": 80.9,
+   "load": 108,
    "steps": null,
-   "sleep_debt_min": 82
+   "sleep_debt_min": 78
   }
  ],
  "nights": [
@@ -306,6 +306,14 @@
   }
  ],
  "activities": [
+  {
+   "date": "2026-12-22",
+   "name": "Indoor ride",
+   "kind": "ride",
+   "min": 45,
+   "avg_hr": 116,
+   "max_hr": 127
+  },
   {
    "date": "2026-12-22",
    "name": "Indoor ride",
@@ -565,13 +573,13 @@
   {
    "week": "2026-12-21",
    "run": 0,
-   "ride": 1.4,
-   "cardio": 1.2,
+   "ride": 3.4,
+   "cardio": 0,
    "strength": 0,
    "other": 0.7,
-   "run_mi": 0,
+   "run_mi": 0.0,
    "ride_mi": 23.0,
-   "sessions": 4,
+   "sessions": 5,
    "partial_days": 2
   }
  ],
@@ -590,7 +598,7 @@
  },
  "zones": {
   "window": "Oct 28 to Dec 22",
-  "hours": 96,
+  "hours": 97,
   "pct": [
    75,
    12,
@@ -602,7 +610,7 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-22T13:29:00-05:00",
+  "pulled_at": "2026-12-22T16:28:00-05:00",
   "days": [
    {
     "date": "2026-12-17",
