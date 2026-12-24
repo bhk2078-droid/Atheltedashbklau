@@ -1,37 +1,29 @@
 {
- "as_of": "2026-12-23",
- "pulled_at": "2026-12-23T13:29:17-05:00",
+ "as_of": "2026-12-24",
+ "pulled_at": "2026-12-24T06:29:44-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
-  "readiness": 39,
+  "readiness": 26,
   "verdict": "rest",
-  "hrv": 98,
-  "hrv_z": -0.83,
+  "hrv": 89,
+  "hrv_z": -1.76,
   "rhr": 39,
   "rhr_z": 0.85,
-  "sleep_min": 506,
-  "sleep_score": 90,
-  "sleep_debt_min": 74,
-  "respiration": 15.6
+  "sleep_min": 438,
+  "sleep_score": 76,
+  "sleep_debt_min": 118,
+  "respiration": 15.8
  },
  "baseline": {
-  "hrv_mean": 106.4,
-  "hrv_sd": 10.1,
+  "hrv_mean": 106.5,
+  "hrv_sd": 9.9,
   "rhr_mean": 37.5,
   "rhr_sd": 1.7,
   "nights": 60,
-  "sleep_need_min": 531
+  "sleep_need_min": 533
  },
  "daily": [
-  {
-   "date": "2026-12-12",
-   "readiness": 35,
-   "verdict": "rest",
-   "load": 87.5,
-   "steps": 20971,
-   "sleep_debt_min": 124
-  },
   {
    "date": "2026-12-13",
    "readiness": 37,
@@ -70,7 +62,7 @@
    "verdict": "steady",
    "load": 57.1,
    "steps": 15530,
-   "sleep_debt_min": 16
+   "sleep_debt_min": 19
   },
   {
    "date": "2026-12-18",
@@ -78,7 +70,7 @@
    "verdict": "go_hard",
    "load": 87.4,
    "steps": 18567,
-   "sleep_debt_min": 21
+   "sleep_debt_min": 25
   },
   {
    "date": "2026-12-19",
@@ -86,7 +78,7 @@
    "verdict": "steady",
    "load": 59.9,
    "steps": 12940,
-   "sleep_debt_min": 68
+   "sleep_debt_min": 72
   },
   {
    "date": "2026-12-20",
@@ -94,7 +86,7 @@
    "verdict": "rest",
    "load": 54.7,
    "steps": 14878,
-   "sleep_debt_min": 147
+   "sleep_debt_min": 151
   },
   {
    "date": "2026-12-21",
@@ -102,7 +94,7 @@
    "verdict": "go_hard",
    "load": 93.6,
    "steps": 14729,
-   "sleep_debt_min": 101
+   "sleep_debt_min": 105
   },
   {
    "date": "2026-12-22",
@@ -110,31 +102,26 @@
    "verdict": "steady",
    "load": 108,
    "steps": 6719,
-   "sleep_debt_min": 78
+   "sleep_debt_min": 82
   },
   {
    "date": "2026-12-23",
    "readiness": 39,
    "verdict": "rest",
    "load": 64.4,
+   "steps": 15448,
+   "sleep_debt_min": 78
+  },
+  {
+   "date": "2026-12-24",
+   "readiness": 26,
+   "verdict": "rest",
+   "load": null,
    "steps": null,
-   "sleep_debt_min": 74
+   "sleep_debt_min": 118
   }
  ],
  "nights": [
-  {
-   "date": "2026-12-10",
-   "asleep": 446,
-   "deep": 62,
-   "light": 313,
-   "rem": 71,
-   "awake": 18,
-   "score": 79,
-   "bed": "20:56",
-   "wake": "04:39",
-   "hrv": 112,
-   "rhr": 38
-  },
   {
    "date": "2026-12-11",
    "asleep": 478,
@@ -302,6 +289,19 @@
    "bed": "21:53",
    "wake": "06:24",
    "hrv": 98,
+   "rhr": 39
+  },
+  {
+   "date": "2026-12-24",
+   "asleep": 438,
+   "deep": 46,
+   "light": 329,
+   "rem": 63,
+   "awake": 11,
+   "score": 76,
+   "bed": "21:16",
+   "wake": "04:45",
+   "hrv": 89,
    "rhr": 39
   }
  ],
@@ -473,22 +473,6 @@
    "min": 60,
    "avg_hr": 107,
    "max_hr": 119
-  },
-  {
-   "date": "2026-12-10",
-   "name": "HYROX Nashville",
-   "kind": "race",
-   "min": 69,
-   "avg_hr": 167,
-   "max_hr": 177
-  },
-  {
-   "date": "2026-12-10",
-   "name": "Race warm-up",
-   "kind": "cardio",
-   "min": 31,
-   "avg_hr": 118,
-   "max_hr": 159
   }
  ],
  "weeks": [
@@ -578,7 +562,7 @@
    "run_mi": 0.0,
    "ride_mi": 23.0,
    "sessions": 6,
-   "partial_days": 3
+   "partial_days": 4
   }
  ],
  "race": {
@@ -595,8 +579,8 @@
   "also": "HYROX NYC, date to be announced"
  },
  "zones": {
-  "window": "Oct 29 to Dec 23",
-  "hours": 97,
+  "window": "Oct 30 to Dec 24",
+  "hours": 95,
   "pct": [
    75,
    12,
@@ -608,7 +592,7 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-23T13:29:17-05:00",
+  "pulled_at": "2026-12-24T06:29:44-05:00",
   "days": [
    {
     "date": "2026-12-17",
