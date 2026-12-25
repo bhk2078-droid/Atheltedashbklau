@@ -1,37 +1,29 @@
 {
  "as_of": "2026-12-25",
- "pulled_at": "2026-12-25T06:29:35-05:00",
+ "pulled_at": "2026-12-25T08:29:24-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
-  "readiness": 26,
-  "verdict": "rest",
-  "hrv": 89,
-  "hrv_z": -1.76,
-  "rhr": 39,
-  "rhr_z": 0.85,
-  "sleep_min": 438,
-  "sleep_score": 76,
-  "sleep_debt_min": 118,
-  "respiration": 15.8
+  "readiness": 66,
+  "verdict": "steady",
+  "hrv": 102,
+  "hrv_z": -0.4,
+  "rhr": 37,
+  "rhr_z": -0.33,
+  "sleep_min": 482,
+  "sleep_score": 89,
+  "sleep_debt_min": 120,
+  "respiration": 14.8
  },
  "baseline": {
-  "hrv_mean": 106.5,
-  "hrv_sd": 9.9,
-  "rhr_mean": 37.5,
+  "hrv_mean": 106.0,
+  "hrv_sd": 10.1,
+  "rhr_mean": 37.6,
   "rhr_sd": 1.7,
   "nights": 60,
   "sleep_need_min": 533
  },
  "daily": [
-  {
-   "date": "2026-12-13",
-   "readiness": 37,
-   "verdict": "rest",
-   "load": 58.8,
-   "steps": 11132,
-   "sleep_debt_min": 100
-  },
   {
    "date": "2026-12-14",
    "readiness": 41,
@@ -119,22 +111,17 @@
    "load": 55.7,
    "steps": 11692,
    "sleep_debt_min": 118
+  },
+  {
+   "date": "2026-12-25",
+   "readiness": 66,
+   "verdict": "steady",
+   "load": null,
+   "steps": null,
+   "sleep_debt_min": 120
   }
  ],
  "nights": [
-  {
-   "date": "2026-12-11",
-   "asleep": 478,
-   "deep": 61,
-   "light": 378,
-   "rem": 39,
-   "awake": 46,
-   "score": 70,
-   "bed": "21:06",
-   "wake": "05:50",
-   "hrv": 82,
-   "rhr": 40
-  },
   {
    "date": "2026-12-12",
    "asleep": 496,
@@ -303,6 +290,19 @@
    "wake": "04:45",
    "hrv": 89,
    "rhr": 39
+  },
+  {
+   "date": "2026-12-25",
+   "asleep": 482,
+   "deep": 58,
+   "light": 305,
+   "rem": 119,
+   "awake": 5,
+   "score": 89,
+   "bed": "23:25",
+   "wake": "07:32",
+   "hrv": 102,
+   "rhr": 37
   }
  ],
  "activities": [
@@ -592,7 +592,7 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-25T06:29:35-05:00",
+  "pulled_at": "2026-12-25T08:29:24-05:00",
   "days": [
    {
     "date": "2026-12-17",
