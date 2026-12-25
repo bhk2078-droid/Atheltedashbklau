@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-24",
- "pulled_at": "2026-12-24T08:29:17-05:00",
+ "as_of": "2026-12-25",
+ "pulled_at": "2026-12-25T06:29:35-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
@@ -117,7 +117,7 @@
    "readiness": 26,
    "verdict": "rest",
    "load": 55.7,
-   "steps": null,
+   "steps": 11692,
    "sleep_debt_min": 118
   }
  ],
@@ -473,14 +473,6 @@
    "min": 60,
    "avg_hr": 114,
    "max_hr": 129
-  },
-  {
-   "date": "2026-12-11",
-   "name": "Elliptical",
-   "kind": "other",
-   "min": 60,
-   "avg_hr": 107,
-   "max_hr": 119
   }
  ],
  "weeks": [
@@ -570,7 +562,7 @@
    "run_mi": 0.0,
    "ride_mi": 23.0,
    "sessions": 7,
-   "partial_days": 4
+   "partial_days": 5
   }
  ],
  "race": {
@@ -587,8 +579,8 @@
   "also": "HYROX NYC, date to be announced"
  },
  "zones": {
-  "window": "Oct 30 to Dec 24",
-  "hours": 96,
+  "window": "Oct 31 to Dec 25",
+  "hours": 95,
   "pct": [
    75,
    12,
@@ -600,7 +592,7 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-24T08:29:17-05:00",
+  "pulled_at": "2026-12-25T06:29:35-05:00",
   "days": [
    {
     "date": "2026-12-17",
