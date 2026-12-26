@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-25",
- "pulled_at": "2026-12-25T21:29:13-05:00",
+ "as_of": "2026-12-26",
+ "pulled_at": "2026-12-26T06:29:22-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
@@ -117,7 +117,7 @@
    "readiness": 66,
    "verdict": "steady",
    "load": 93.1,
-   "steps": null,
+   "steps": 14927,
    "sleep_debt_min": 116
   }
  ],
@@ -463,24 +463,6 @@
    "min": 75,
    "avg_hr": 127,
    "max_hr": 151
-  },
-  {
-   "date": "2026-12-12",
-   "name": "Treadmill run",
-   "kind": "run",
-   "min": 60,
-   "mi": 6.3,
-   "pace": "9:31/mi",
-   "avg_hr": 132,
-   "max_hr": 141
-  },
-  {
-   "date": "2026-12-12",
-   "name": "Stair stepper",
-   "kind": "other",
-   "min": 60,
-   "avg_hr": 114,
-   "max_hr": 129
   }
  ],
  "weeks": [
@@ -570,7 +552,7 @@
    "run_mi": 0.0,
    "ride_mi": 23.0,
    "sessions": 8,
-   "partial_days": 5
+   "partial_days": 6
   }
  ],
  "race": {
@@ -587,20 +569,20 @@
   "also": "HYROX NYC, date to be announced"
  },
  "zones": {
-  "window": "Oct 31 to Dec 25",
-  "hours": 96,
+  "window": "Nov 1 to Dec 26",
+  "hours": 95,
   "pct": [
    74,
    12,
    6,
-   4,
+   5,
    3
   ]
  },
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-25T13:29:29-05:00",
+  "pulled_at": "2026-12-26T06:29:22-05:00",
   "days": [
    {
     "date": "2026-12-17",
