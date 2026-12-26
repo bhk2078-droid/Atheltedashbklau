@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-25",
- "pulled_at": "2026-12-25T13:29:29-05:00",
+ "pulled_at": "2026-12-25T21:29:13-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
@@ -12,7 +12,7 @@
   "rhr_z": -0.33,
   "sleep_min": 482,
   "sleep_score": 89,
-  "sleep_debt_min": 120,
+  "sleep_debt_min": 116,
   "respiration": 14.8
  },
  "baseline": {
@@ -21,7 +21,7 @@
   "rhr_mean": 37.6,
   "rhr_sd": 1.7,
   "nights": 60,
-  "sleep_need_min": 533
+  "sleep_need_min": 531
  },
  "daily": [
   {
@@ -70,7 +70,7 @@
    "verdict": "steady",
    "load": 59.9,
    "steps": 12940,
-   "sleep_debt_min": 72
+   "sleep_debt_min": 68
   },
   {
    "date": "2026-12-20",
@@ -78,7 +78,7 @@
    "verdict": "rest",
    "load": 54.7,
    "steps": 14878,
-   "sleep_debt_min": 151
+   "sleep_debt_min": 147
   },
   {
    "date": "2026-12-21",
@@ -86,7 +86,7 @@
    "verdict": "go_hard",
    "load": 93.6,
    "steps": 14729,
-   "sleep_debt_min": 105
+   "sleep_debt_min": 101
   },
   {
    "date": "2026-12-22",
@@ -94,7 +94,7 @@
    "verdict": "steady",
    "load": 108,
    "steps": 6719,
-   "sleep_debt_min": 82
+   "sleep_debt_min": 78
   },
   {
    "date": "2026-12-23",
@@ -102,7 +102,7 @@
    "verdict": "rest",
    "load": 64.4,
    "steps": 15448,
-   "sleep_debt_min": 78
+   "sleep_debt_min": 74
   },
   {
    "date": "2026-12-24",
@@ -110,7 +110,7 @@
    "verdict": "rest",
    "load": 55.7,
    "steps": 11692,
-   "sleep_debt_min": 118
+   "sleep_debt_min": 113
   },
   {
    "date": "2026-12-25",
@@ -118,7 +118,7 @@
    "verdict": "steady",
    "load": 93.1,
    "steps": null,
-   "sleep_debt_min": 120
+   "sleep_debt_min": 116
   }
  ],
  "nights": [
