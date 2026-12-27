@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-27",
- "pulled_at": "2026-12-27T08:29:20-05:00",
+ "pulled_at": "2026-12-27T13:29:40-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
@@ -116,7 +116,7 @@
    "date": "2026-12-27",
    "readiness": 67,
    "verdict": "steady",
-   "load": null,
+   "load": 32.1,
    "steps": null,
    "sleep_debt_min": 109
   }
@@ -306,6 +306,14 @@
   }
  ],
  "activities": [
+  {
+   "date": "2026-12-27",
+   "name": "Strength",
+   "kind": "other",
+   "min": 96,
+   "avg_hr": 105,
+   "max_hr": 179
+  },
   {
    "date": "2026-12-26",
    "name": "Palm Beach County - Easy",
@@ -557,11 +565,11 @@
    "run": 1.3,
    "ride": 3.4,
    "cardio": 5.6,
-   "strength": 0,
+   "strength": 1.6,
    "other": 0.7,
    "run_mi": 8.5,
    "ride_mi": 23.0,
-   "sessions": 10,
+   "sessions": 11,
    "partial_days": 7
   }
  ],
@@ -580,7 +588,7 @@
  },
  "zones": {
   "window": "Nov 2 to Dec 27",
-  "hours": 96,
+  "hours": 98,
   "pct": [
    75,
    12,
@@ -592,7 +600,7 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-27T08:29:20-05:00",
+  "pulled_at": "2026-12-27T13:29:40-05:00",
   "days": [
    {
     "date": "2026-12-17",
