@@ -1,37 +1,29 @@
 {
  "as_of": "2026-12-27",
- "pulled_at": "2026-12-27T06:29:26-05:00",
+ "pulled_at": "2026-12-27T08:29:20-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
-  "readiness": 36,
-  "verdict": "rest",
-  "hrv": 95,
-  "hrv_z": -1.09,
-  "rhr": 40,
-  "rhr_z": 1.4,
-  "sleep_min": 471,
-  "sleep_score": 81,
-  "sleep_debt_min": 117,
-  "respiration": 16
+  "readiness": 67,
+  "verdict": "steady",
+  "hrv": 107,
+  "hrv_z": 0.15,
+  "rhr": 38,
+  "rhr_z": 0.22,
+  "sleep_min": 495,
+  "sleep_score": 85,
+  "sleep_debt_min": 109,
+  "respiration": 15
  },
  "baseline": {
-  "hrv_mean": 105.6,
-  "hrv_sd": 9.8,
+  "hrv_mean": 105.5,
+  "hrv_sd": 9.9,
   "rhr_mean": 37.6,
   "rhr_sd": 1.7,
   "nights": 60,
   "sleep_need_min": 528
  },
  "daily": [
-  {
-   "date": "2026-12-15",
-   "readiness": 46,
-   "verdict": "rest",
-   "load": 96.7,
-   "steps": 18184,
-   "sleep_debt_min": 63
-  },
   {
    "date": "2026-12-16",
    "readiness": 49,
@@ -119,22 +111,17 @@
    "load": 141.5,
    "steps": 28515,
    "sleep_debt_min": 117
+  },
+  {
+   "date": "2026-12-27",
+   "readiness": 67,
+   "verdict": "steady",
+   "load": null,
+   "steps": null,
+   "sleep_debt_min": 109
   }
  ],
  "nights": [
-  {
-   "date": "2026-12-13",
-   "asleep": 520,
-   "deep": 69,
-   "light": 350,
-   "rem": 101,
-   "awake": 9,
-   "score": 88,
-   "bed": "22:40",
-   "wake": "07:29",
-   "hrv": 91,
-   "rhr": 39
-  },
   {
    "date": "2026-12-14",
    "asleep": 556,
@@ -303,6 +290,19 @@
    "wake": "07:01",
    "hrv": 95,
    "rhr": 40
+  },
+  {
+   "date": "2026-12-27",
+   "asleep": 495,
+   "deep": 60,
+   "light": 367,
+   "rem": 68,
+   "awake": 6,
+   "score": 85,
+   "bed": "23:07",
+   "wake": "07:28",
+   "hrv": 107,
+   "rhr": 38
   }
  ],
  "activities": [
@@ -592,7 +592,7 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-27T06:29:26-05:00",
+  "pulled_at": "2026-12-27T08:29:20-05:00",
   "days": [
    {
     "date": "2026-12-17",
