@@ -1,19 +1,19 @@
 {
  "as_of": "2026-12-28",
- "pulled_at": "2026-12-28T06:35:00-05:00",
+ "pulled_at": "2026-12-28T08:30:00-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
-  "readiness": 67,
-  "verdict": "steady",
-  "hrv": 107,
-  "hrv_z": 0.15,
-  "rhr": 38,
-  "rhr_z": 0.22,
-  "sleep_min": 495,
-  "sleep_score": 85,
-  "sleep_debt_min": 109,
-  "respiration": 15
+  "readiness": 53,
+  "verdict": "easy",
+  "hrv": 100,
+  "hrv_z": -0.55,
+  "rhr": 39,
+  "rhr_z": 0.79,
+  "sleep_min": 483,
+  "sleep_score": 90,
+  "sleep_debt_min": 91,
+  "respiration": 15.1
  },
  "baseline": {
   "hrv_mean": 105.5,
@@ -24,14 +24,6 @@
   "sleep_need_min": 520
  },
  "daily": [
-  {
-   "date": "2026-12-16",
-   "readiness": 49,
-   "verdict": "rest",
-   "load": 65.6,
-   "steps": 11937,
-   "sleep_debt_min": 30
-  },
   {
    "date": "2026-12-17",
    "readiness": 69,
@@ -92,7 +84,7 @@
    "date": "2026-12-24",
    "readiness": 27,
    "verdict": "rest",
-   "load": 55.7,
+   "load": 55.6,
    "steps": 11692,
    "sleep_debt_min": 90
   },
@@ -108,7 +100,7 @@
    "date": "2026-12-26",
    "readiness": 36,
    "verdict": "rest",
-   "load": 141.5,
+   "load": 141.4,
    "steps": 28515,
    "sleep_debt_min": 99
   },
@@ -119,22 +111,17 @@
    "load": 32.1,
    "steps": 10330,
    "sleep_debt_min": 90
+  },
+  {
+   "date": "2026-12-28",
+   "readiness": 53,
+   "verdict": "easy",
+   "load": null,
+   "steps": null,
+   "sleep_debt_min": 91
   }
  ],
  "nights": [
-  {
-   "date": "2026-12-14",
-   "asleep": 556,
-   "deep": 66,
-   "light": 408,
-   "rem": 82,
-   "awake": 18,
-   "score": 82,
-   "bed": "21:24",
-   "wake": "06:58",
-   "hrv": 85,
-   "rhr": 38
-  },
   {
    "date": "2026-12-15",
    "asleep": 516,
@@ -303,6 +290,19 @@
    "wake": "07:28",
    "hrv": 107,
    "rhr": 38
+  },
+  {
+   "date": "2026-12-28",
+   "asleep": 483,
+   "deep": 98,
+   "light": 289,
+   "rem": 96,
+   "awake": 4,
+   "score": 90,
+   "bed": "23:25",
+   "wake": "07:32",
+   "hrv": 100,
+   "rhr": 39
   }
  ],
  "activities": [
@@ -577,11 +577,11 @@
   "also": "HYROX NYC, date to be announced"
  },
  "zones": {
-  "window": "Nov 2 to Dec 28",
-  "hours": 98,
+  "window": "Nov 3 to Dec 28",
+  "hours": 97,
   "pct": [
    75,
-   12,
+   13,
    5,
    4,
    3
@@ -590,7 +590,7 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-28T06:35:00-05:00",
+  "pulled_at": "2026-12-28T08:30:00-05:00",
   "days": [
    {
     "date": "2026-12-17",
