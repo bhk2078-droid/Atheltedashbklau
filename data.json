@@ -1,6 +1,6 @@
 {
  "as_of": "2026-12-29",
- "pulled_at": "2026-12-29T13:29:00-05:00",
+ "pulled_at": "2026-12-29T17:29:00-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
@@ -12,7 +12,7 @@
   "rhr_z": 1.35,
   "sleep_min": 545,
   "sleep_score": 92,
-  "sleep_debt_min": 61,
+  "sleep_debt_min": 56,
   "respiration": 14.3
  },
  "baseline": {
@@ -116,9 +116,9 @@
    "date": "2026-12-29",
    "readiness": 57,
    "verdict": "steady",
-   "load": 82.8,
+   "load": 88,
    "steps": null,
-   "sleep_debt_min": 61
+   "sleep_debt_min": 56
   }
  ],
  "nights": [
@@ -306,6 +306,14 @@
   }
  ],
  "activities": [
+  {
+   "date": "2026-12-29",
+   "name": "Indoor ride",
+   "kind": "ride",
+   "min": 11,
+   "avg_hr": 109,
+   "max_hr": 117
+  },
   {
    "date": "2026-12-29",
    "name": "Treadmill run",
@@ -555,13 +563,13 @@
   {
    "week": "2026-12-28",
    "run": 1.2,
-   "ride": 2,
+   "ride": 2.2,
    "cardio": 0,
    "strength": 0,
    "other": 0,
    "run_mi": 7.5,
-   "ride_mi": 50.2,
-   "sessions": 2,
+   "ride_mi": 54.5,
+   "sessions": 3,
    "partial_days": 2
   }
  ],
@@ -592,7 +600,7 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-29T13:29:00-05:00",
+  "pulled_at": "2026-12-29T17:29:00-05:00",
   "days": [
    {
     "date": "2026-12-17",
