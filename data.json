@@ -1,13 +1,13 @@
 {
  "as_of": "2026-12-29",
- "pulled_at": "2026-12-29T08:35:00-05:00",
+ "pulled_at": "2026-12-29T13:29:00-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
-  "readiness": 58,
+  "readiness": 57,
   "verdict": "steady",
-  "hrv": 100,
-  "hrv_z": -0.55,
+  "hrv": 105,
+  "hrv_z": -0.04,
   "rhr": 40,
   "rhr_z": 1.35,
   "sleep_min": 545,
@@ -16,7 +16,7 @@
   "respiration": 14.3
  },
  "baseline": {
-  "hrv_mean": 105.5,
+  "hrv_mean": 105.4,
   "hrv_sd": 9.9,
   "rhr_mean": 37.7,
   "rhr_sd": 1.7,
@@ -114,27 +114,14 @@
   },
   {
    "date": "2026-12-29",
-   "readiness": 58,
+   "readiness": 57,
    "verdict": "steady",
-   "load": null,
+   "load": 82.8,
    "steps": null,
    "sleep_debt_min": 61
   }
  ],
  "nights": [
-  {
-   "date": "2026-12-15",
-   "asleep": 516,
-   "deep": 63,
-   "light": 357,
-   "rem": 96,
-   "awake": 3,
-   "score": 87,
-   "bed": "21:21",
-   "wake": "06:00",
-   "hrv": 95,
-   "rhr": 39
-  },
   {
    "date": "2026-12-16",
    "asleep": 575,
@@ -303,9 +290,32 @@
    "wake": "07:32",
    "hrv": 100,
    "rhr": 39
+  },
+  {
+   "date": "2026-12-29",
+   "asleep": 545,
+   "deep": 79,
+   "light": 359,
+   "rem": 107,
+   "awake": 3,
+   "score": 92,
+   "bed": "22:38",
+   "wake": "07:46",
+   "hrv": 105,
+   "rhr": 40
   }
  ],
  "activities": [
+  {
+   "date": "2026-12-29",
+   "name": "Treadmill run",
+   "kind": "run",
+   "min": 75,
+   "mi": 7.5,
+   "pace": "9:59/mi",
+   "avg_hr": 143,
+   "max_hr": 170
+  },
   {
    "date": "2026-12-28",
    "name": "Indoor ride",
@@ -544,14 +554,14 @@
   },
   {
    "week": "2026-12-28",
-   "run": 0,
+   "run": 1.2,
    "ride": 2,
    "cardio": 0,
    "strength": 0,
    "other": 0,
-   "run_mi": 0.0,
+   "run_mi": 7.5,
    "ride_mi": 50.2,
-   "sessions": 1,
+   "sessions": 2,
    "partial_days": 2
   }
  ],
@@ -570,10 +580,10 @@
  },
  "zones": {
   "window": "Nov 4 to Dec 29",
-  "hours": 98,
+  "hours": 99,
   "pct": [
    75,
-   12,
+   13,
    5,
    4,
    3
@@ -582,7 +592,7 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-29T08:35:00-05:00",
+  "pulled_at": "2026-12-29T13:29:00-05:00",
   "days": [
    {
     "date": "2026-12-17",
