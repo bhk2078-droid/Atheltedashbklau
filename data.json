@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-30",
- "pulled_at": "2026-12-30T13:28:00-05:00",
+ "as_of": "2026-12-31",
+ "pulled_at": "2026-12-31T06:35:00-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
@@ -117,7 +117,7 @@
    "readiness": 24,
    "verdict": "rest",
    "load": 69.7,
-   "steps": null,
+   "steps": 9413,
    "sleep_debt_min": 34
   }
  ],
@@ -480,14 +480,6 @@
    "pace": "10:19/mi",
    "avg_hr": 143,
    "max_hr": 166
-  },
-  {
-   "date": "2026-12-17",
-   "name": "Cardio",
-   "kind": "cardio",
-   "min": 75,
-   "avg_hr": 126,
-   "max_hr": 140
   }
  ],
  "weeks": [
@@ -578,7 +570,7 @@
    "run_mi": 7.5,
    "ride_mi": 75.8,
    "sessions": 5,
-   "partial_days": 3
+   "partial_days": 4
   }
  ],
  "race": {
@@ -595,12 +587,12 @@
   "also": "HYROX NYC, date to be announced"
  },
  "zones": {
-  "window": "Nov 5 to Dec 30",
-  "hours": 98.8,
+  "window": "Nov 6 to Dec 31",
+  "hours": 96.4,
   "pct": [
-   74,
+   75,
    13,
-   6,
+   5,
    4,
    3
   ]
@@ -608,17 +600,8 @@
  "device": "Garmin Forerunner 970",
  "nutrition": {
   "source": "Alma",
-  "pulled_at": "2026-12-30T06:35:00-05:00",
+  "pulled_at": "2026-12-31T06:35:00-05:00",
   "days": [
-   {
-    "date": "2026-12-17",
-    "kcal": 2416,
-    "p": 194.6,
-    "c": 290.6,
-    "f": 54.4,
-    "fiber": 38.7,
-    "meals": 6
-   },
    {
     "date": "2026-12-18",
     "kcal": 705,
