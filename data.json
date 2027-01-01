@@ -1,37 +1,29 @@
 {
  "as_of": "2027-01-01",
- "pulled_at": "2027-01-01T06:29:00-05:00",
+ "pulled_at": "2027-01-01T13:30:00-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
-  "readiness": 42,
+  "readiness": 47,
   "verdict": "rest",
-  "hrv": 94,
-  "hrv_z": -1.06,
-  "rhr": 40,
-  "rhr_z": 1.17,
-  "sleep_min": 490,
-  "sleep_score": 84,
-  "sleep_debt_min": 37,
-  "respiration": 14.8
+  "hrv": 103,
+  "hrv_z": -0.15,
+  "rhr": 42,
+  "rhr_z": 2.21,
+  "sleep_min": 500,
+  "sleep_score": 83,
+  "sleep_debt_min": 33,
+  "respiration": 15.1
  },
  "baseline": {
-  "hrv_mean": 104.4,
+  "hrv_mean": 104.5,
   "hrv_sd": 9.8,
   "rhr_mean": 37.9,
-  "rhr_sd": 1.8,
+  "rhr_sd": 1.9,
   "nights": 60,
   "sleep_need_min": 508
  },
  "daily": [
-  {
-   "date": "2026-12-20",
-   "readiness": 45,
-   "verdict": "rest",
-   "load": 54.7,
-   "steps": 14878,
-   "sleep_debt_min": 140
-  },
   {
    "date": "2026-12-21",
    "readiness": 95,
@@ -92,7 +84,7 @@
    "date": "2026-12-28",
    "readiness": 54,
    "verdict": "easy",
-   "load": 72.3,
+   "load": 72.2,
    "steps": 9717,
    "sleep_debt_min": 63
   },
@@ -116,25 +108,20 @@
    "date": "2026-12-31",
    "readiness": 42,
    "verdict": "rest",
-   "load": 88.6,
+   "load": 88.5,
    "steps": 15582,
    "sleep_debt_min": 37
+  },
+  {
+   "date": "2027-01-01",
+   "readiness": 47,
+   "verdict": "rest",
+   "load": 86.8,
+   "steps": null,
+   "sleep_debt_min": 33
   }
  ],
  "nights": [
-  {
-   "date": "2026-12-18",
-   "asleep": 516,
-   "deep": 58,
-   "light": 324,
-   "rem": 134,
-   "awake": 6,
-   "score": 92,
-   "bed": "21:12",
-   "wake": "05:54",
-   "hrv": 114,
-   "rhr": 36
-  },
   {
    "date": "2026-12-19",
    "asleep": 448,
@@ -303,9 +290,41 @@
    "wake": "07:01",
    "hrv": 94,
    "rhr": 40
+  },
+  {
+   "date": "2027-01-01",
+   "asleep": 500,
+   "deep": 49,
+   "light": 390,
+   "rem": 61,
+   "awake": 8,
+   "score": 83,
+   "bed": "00:33",
+   "wake": "09:00",
+   "hrv": 103,
+   "rhr": 42
   }
  ],
  "activities": [
+  {
+   "date": "2027-01-01",
+   "name": "Indoor ride",
+   "kind": "ride",
+   "min": 10,
+   "avg_hr": 124,
+   "max_hr": 130,
+   "watts": 146
+  },
+  {
+   "date": "2027-01-01",
+   "name": "Treadmill run",
+   "kind": "run",
+   "min": 77,
+   "mi": 7.5,
+   "pace": "10:16/mi",
+   "avg_hr": 141,
+   "max_hr": 165
+  },
   {
    "date": "2026-12-31",
    "name": "Indoor ride",
@@ -561,14 +580,14 @@
   },
   {
    "week": "2026-12-28",
-   "run": 1.2,
-   "ride": 4,
+   "run": 2.5,
+   "ride": 4.1,
    "cardio": 2.5,
    "strength": 0,
    "other": 0,
-   "run_mi": 7.5,
-   "ride_mi": 88.7,
-   "sessions": 7,
+   "run_mi": 15.0,
+   "ride_mi": 91.6,
+   "sessions": 9,
    "partial_days": 5
   }
  ],
@@ -587,11 +606,11 @@
  },
  "zones": {
   "window": "Nov 7 to Jan 1",
-  "hours": 97.1,
+  "hours": 98.5,
   "pct": [
-   75,
+   74,
    13,
-   5,
+   6,
    4,
    3
   ]
