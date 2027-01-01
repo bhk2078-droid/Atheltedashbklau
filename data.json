@@ -1,6 +1,6 @@
 {
- "as_of": "2026-12-31",
- "pulled_at": "2026-12-31T17:30:00-05:00",
+ "as_of": "2027-01-01",
+ "pulled_at": "2027-01-01T06:29:00-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
@@ -117,7 +117,7 @@
    "readiness": 42,
    "verdict": "rest",
    "load": 88.6,
-   "steps": null,
+   "steps": 15582,
    "sleep_debt_min": 37
   }
  ],
@@ -479,24 +479,6 @@
    "min": 90,
    "avg_hr": 120,
    "max_hr": 149
-  },
-  {
-   "date": "2026-12-18",
-   "name": "Indoor ride",
-   "kind": "ride",
-   "min": 10,
-   "avg_hr": 116,
-   "max_hr": 128
-  },
-  {
-   "date": "2026-12-18",
-   "name": "Treadmill run",
-   "kind": "run",
-   "min": 74,
-   "mi": 7.1,
-   "pace": "10:19/mi",
-   "avg_hr": 143,
-   "max_hr": 166
   }
  ],
  "weeks": [
@@ -587,7 +569,7 @@
    "run_mi": 7.5,
    "ride_mi": 88.7,
    "sessions": 7,
-   "partial_days": 4
+   "partial_days": 5
   }
  ],
  "race": {
@@ -604,8 +586,8 @@
   "also": "HYROX NYC, date to be announced"
  },
  "zones": {
-  "window": "Nov 6 to Dec 31",
-  "hours": 98.4,
+  "window": "Nov 7 to Jan 1",
+  "hours": 97.1,
   "pct": [
    75,
    13,
