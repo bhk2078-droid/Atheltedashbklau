@@ -1,18 +1,18 @@
 {
  "as_of": "2027-01-02",
- "pulled_at": "2027-01-02T08:32:00-05:00",
+ "pulled_at": "2027-01-02T13:29:00-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
-  "readiness": 29,
+  "readiness": 30,
   "verdict": "rest",
   "hrv": 90,
   "hrv_z": -1.48,
   "rhr": 43,
   "rhr_z": 2.62,
-  "sleep_min": 511,
+  "sleep_min": 548,
   "sleep_score": 89,
-  "sleep_debt_min": 23,
+  "sleep_debt_min": 12,
   "respiration": 15.5
  },
  "baseline": {
@@ -114,11 +114,11 @@
   },
   {
    "date": "2027-01-02",
-   "readiness": 29,
+   "readiness": 30,
    "verdict": "rest",
-   "load": null,
+   "load": 62.6,
    "steps": null,
-   "sleep_debt_min": 23
+   "sleep_debt_min": 12
   }
  ],
  "nights": [
@@ -293,19 +293,27 @@
   },
   {
    "date": "2027-01-02",
-   "asleep": 511,
+   "asleep": 548,
    "deep": 81,
-   "light": 343,
+   "light": 380,
    "rem": 87,
    "awake": 5,
    "score": 89,
    "bed": "23:31",
-   "wake": "08:07",
+   "wake": "08:45",
    "hrv": 90,
    "rhr": 43
   }
  ],
  "activities": [
+  {
+   "date": "2027-01-02",
+   "name": "Cardio",
+   "kind": "cardio",
+   "min": 90,
+   "avg_hr": 122,
+   "max_hr": 157
+  },
   {
    "date": "2027-01-01",
    "name": "Indoor ride",
@@ -574,12 +582,12 @@
    "week": "2026-12-28",
    "run": 2.5,
    "ride": 4.1,
-   "cardio": 2.5,
+   "cardio": 4,
    "strength": 0,
    "other": 0,
    "run_mi": 15.0,
    "ride_mi": 91.6,
-   "sessions": 9,
+   "sessions": 10,
    "partial_days": 6
   }
  ],
@@ -598,9 +606,9 @@
  },
  "zones": {
   "window": "Nov 8 to Jan 2",
-  "hours": 97,
+  "hours": 98.5,
   "pct": [
-   74,
+   75,
    13,
    6,
    4,
