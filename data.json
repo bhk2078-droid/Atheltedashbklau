@@ -1,6 +1,6 @@
 {
- "as_of": "2027-01-01",
- "pulled_at": "2027-01-01T13:30:00-05:00",
+ "as_of": "2027-01-02",
+ "pulled_at": "2027-01-02T06:29:24-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
@@ -117,7 +117,7 @@
    "readiness": 47,
    "verdict": "rest",
    "load": 86.8,
-   "steps": null,
+   "steps": 15348,
    "sleep_debt_min": 33
   }
  ],
@@ -490,14 +490,6 @@
    "min": 60,
    "avg_hr": 117,
    "max_hr": 129
-  },
-  {
-   "date": "2026-12-19",
-   "name": "Cardio",
-   "kind": "cardio",
-   "min": 90,
-   "avg_hr": 120,
-   "max_hr": 149
   }
  ],
  "weeks": [
@@ -588,7 +580,7 @@
    "run_mi": 15.0,
    "ride_mi": 91.6,
    "sessions": 9,
-   "partial_days": 5
+   "partial_days": 6
   }
  ],
  "race": {
@@ -605,8 +597,8 @@
   "also": "HYROX NYC, date to be announced"
  },
  "zones": {
-  "window": "Nov 7 to Jan 1",
-  "hours": 98.5,
+  "window": "Nov 8 to Jan 2",
+  "hours": 97,
   "pct": [
    74,
    13,
