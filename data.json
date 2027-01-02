@@ -1,37 +1,29 @@
 {
  "as_of": "2027-01-02",
- "pulled_at": "2027-01-02T06:29:24-05:00",
+ "pulled_at": "2027-01-02T08:32:00-05:00",
  "source": "Garmin Forerunner 970 via Athlete Data",
  "athlete": "Ben",
  "today": {
-  "readiness": 47,
+  "readiness": 29,
   "verdict": "rest",
-  "hrv": 103,
-  "hrv_z": -0.15,
-  "rhr": 42,
-  "rhr_z": 2.21,
-  "sleep_min": 500,
-  "sleep_score": 83,
-  "sleep_debt_min": 33,
-  "respiration": 15.1
+  "hrv": 90,
+  "hrv_z": -1.48,
+  "rhr": 43,
+  "rhr_z": 2.62,
+  "sleep_min": 511,
+  "sleep_score": 89,
+  "sleep_debt_min": 23,
+  "respiration": 15.5
  },
  "baseline": {
-  "hrv_mean": 104.5,
-  "hrv_sd": 9.8,
-  "rhr_mean": 37.9,
+  "hrv_mean": 104.2,
+  "hrv_sd": 9.6,
+  "rhr_mean": 38.0,
   "rhr_sd": 1.9,
   "nights": 60,
   "sleep_need_min": 508
  },
  "daily": [
-  {
-   "date": "2026-12-21",
-   "readiness": 95,
-   "verdict": "go_hard",
-   "load": 93.6,
-   "steps": 14729,
-   "sleep_debt_min": 80
-  },
   {
    "date": "2026-12-22",
    "readiness": 76,
@@ -68,7 +60,7 @@
    "date": "2026-12-26",
    "readiness": 37,
    "verdict": "rest",
-   "load": 141.2,
+   "load": 141.1,
    "steps": 28515,
    "sleep_debt_min": 72
   },
@@ -92,7 +84,7 @@
    "date": "2026-12-29",
    "readiness": 58,
    "verdict": "steady",
-   "load": 154.8,
+   "load": 154.7,
    "steps": 19114,
    "sleep_debt_min": 31
   },
@@ -119,22 +111,17 @@
    "load": 86.8,
    "steps": 15348,
    "sleep_debt_min": 33
+  },
+  {
+   "date": "2027-01-02",
+   "readiness": 29,
+   "verdict": "rest",
+   "load": null,
+   "steps": null,
+   "sleep_debt_min": 23
   }
  ],
  "nights": [
-  {
-   "date": "2026-12-19",
-   "asleep": 448,
-   "deep": 44,
-   "light": 277,
-   "rem": 127,
-   "awake": 2,
-   "score": 83,
-   "bed": "00:30",
-   "wake": "08:00",
-   "hrv": 104,
-   "rhr": 38
-  },
   {
    "date": "2026-12-20",
    "asleep": 380,
@@ -303,6 +290,19 @@
    "wake": "09:00",
    "hrv": 103,
    "rhr": 42
+  },
+  {
+   "date": "2027-01-02",
+   "asleep": 511,
+   "deep": 81,
+   "light": 343,
+   "rem": 87,
+   "awake": 5,
+   "score": 89,
+   "bed": "23:31",
+   "wake": "08:07",
+   "hrv": 90,
+   "rhr": 43
   }
  ],
  "activities": [
